@@ -1,0 +1,2 @@
+# CryptoBox collector
+Cloud service. Configure API_ID, API_HASH, TG_SESSION, BOT_TOKEN, SOURCE_IDS, DEST_ID as private environment variables. Never commit credentials. Destination history is used for deduplication after restart; user session must have access to destination and all sources. Polls new messages while running. Conservative text-code extraction; no image OCR or validity checks. Free hosting may sleep and messages during downtime may be missed. Status endpoint exposes only operational status.
